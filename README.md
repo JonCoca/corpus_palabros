@@ -1,3 +1,125 @@
+# Palabros Word Corpus
+
+[English](#palabros-word-corpus) · [Español](#corpus-de-palabros)
+
+*The Spanish spelling game · [palabros.org](https://palabros.org/)*  
+Data as of 5 December 2026.
+
+These are the words from Palabros, ready to use outside the game. Use them in a Spanish language class, with learners of Spanish as a foreign language, or for independent study.
+
+**[Download the complete corpus (ZIP)](https://github.com/JonCoca/corpus_palabros/raw/refs/heads/main/palabros-corpus.zip)**
+
+| Folder in the ZIP | Contents |
+| --- | --- |
+| `listas/` | Complete word lists for four game modes. |
+| `palabros-de-papel/` | Printable weekly worksheets. |
+
+The [Palabros corpus](https://palabros.org/corpus) is available under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The full text is in [LICENSE](LICENSE).
+
+## Word lists
+
+Each game mode comes in three files containing the same words.
+
+- **PDF with answers.** For reading or printing.
+- **PDF without answers.** The file ending in `-sin-soluciones.pdf` is the exercise sheet. It uses the same entries, order and numbering as the answer key, so you can work on one sheet and check your answers against the other.
+- **CSV.** The same data in a table you can sort, filter or process in a program.
+
+The other game modes draw on these lists. *¡Vaya racha!* uses the *¡A pelo!* list, and each harder variant uses the list for its own mode.
+
+### Clásico · 571 entries
+
+The game gives you a definition and two words to choose from. Often both words exist but are easily confused in writing, as with *baca* (a roof rack) and *vaca* (a cow). In other entries, one option is a misspelling.
+
+| File | Contents |
+| --- | --- |
+| `palabros-clasico.pdf` | Answer key for reading or printing. Each entry gives the correct word, its definition, the other option shown in the game and an explanation where available. |
+| `palabros-clasico-sin-soluciones.pdf` | Worksheet with the definition and both options. Circle the word that matches the definition. |
+| `palabros-clasico.csv` | The columns are `Correcta` (correct word), `La otra opción` (other option), `Definición` (definition), `Explicación` (explanation) and `Dificultad (0 a 5)` (difficulty from 0 to 5). |
+
+### ¡A pelo! · 1,047 pairs
+
+You see two spellings of the same word, without a definition or any context. Only one spelling is correct. The *¡Vaya racha!* mode uses these words too.
+
+| File | Contents |
+| --- | --- |
+| `palabros-a-pelo.pdf` | Answer key for reading or printing. Each pair includes the correct spelling, the incorrect spelling and the rule or reason. |
+| `palabros-a-pelo-sin-soluciones.pdf` | Worksheet with both spellings unmarked. Circle the correct one. |
+| `palabros-a-pelo.csv` | The columns are `Correcta` (correct spelling), `Incorrecta` (incorrect spelling), `Explicación` (explanation) and `Dificultad (0 a 5)` (difficulty from 0 to 5). |
+
+### ¡Todo o nada! · 196 pairs
+
+You see two forms and have four possible answers. Choose whether only the first is correct, only the second is correct, both are correct or neither is correct.
+
+| File | Contents |
+| --- | --- |
+| `palabros-todo-o-nada.pdf` | Answer key for reading or printing. Each pair comes with its answer and, where available, a definition and an explanation. |
+| `palabros-todo-o-nada-sin-soluciones.pdf` | Worksheet with a checkbox beside each form. Tick every form that is spelled correctly. |
+| `palabros-todo-o-nada.csv` | The columns are `Opción A` (option A), `Opción B` (option B), `Respuesta` (answer), `Definición` (definition), `Explicación` (explanation) and `Dificultad (0 a 5)` (difficulty from 0 to 5). |
+
+### Doblaje latino · 65 items
+
+What do people in different countries call the same thing? Each word is paired with the country assigned to it in the game. All the words are valid, and many are also used in other countries.
+
+| File | Contents |
+| --- | --- |
+| `palabros-doblaje-latino.pdf` | Answer key for reading or printing. Each item appears with its different names and the country associated with each name. |
+| `palabros-doblaje-latino-sin-soluciones.pdf` | Worksheet listing each item, its names and the countries. Write the matching name next to each country. |
+| `palabros-doblaje-latino.csv` | One row per name, for a total of 206 rows. The three columns are `Qué es` (what it is), `País` (country) and `Palabra` (word). |
+
+### All the lists in one workbook
+
+**`palabros-todas-las-palabras.xlsx`**
+
+The Excel workbook has one sheet per mode, with the same columns as the CSV files. You can sort the entries, look up a word or filter by difficulty. It is the easiest way to browse the lists.
+
+### Reading the files
+
+- The difficulty scale runs from 0 (easiest) to 5 (hardest), just as it does in the game. *Doblaje latino* has no difficulty ratings.
+- In the PDFs with answers, the correct form is marked and shown in **bold**.
+- The CSV files use UTF-8 encoding and a semicolon as the delimiter. If Excel opens a file in a single column, as can happen with English-language settings, import it with the delimiter set to semicolon. You can also open the Excel workbook (`palabros-todas-las-palabras.xlsx`) directly.
+
+## Palabros de papel · Printable worksheets
+
+This folder contains the 14 weekly [Palabros de papel](https://palabros.org/papel) worksheets published between 31 August and 3 December 2026, from oldest to newest.
+
+- **Page 1 is the exercise.** Each entry gives a definition and spelling options from *Clásico*. Circle the correct word.
+- **Page 2 is the answer key.**
+- Some worksheets include a third page of examples to read. It features pairs in which both spellings are valid and items from *Doblaje latino*. The table shows which extras each worksheet includes.
+
+You can also read the worksheets online at [palabros.org/papel](https://palabros.org/papel).
+
+| Weekly worksheet (PDF) | Clásico words | Pairs with two valid spellings | Doblaje latino items |
+| --- | --- | --- | --- |
+| `01_semana-1-septiembre.pdf` | 25 | — | — |
+| `02_semana-2-septiembre.pdf` | 25 | — | 5 |
+| `03_semana-3-septiembre.pdf` | 25 | — | 5 |
+| `04_semana-4-septiembre.pdf` | 25 | — | 5 |
+| `05_semana-5-septiembre.pdf` | 25 | — | 5 |
+| `06_semana-1-octubre.pdf` | 25 | 5 | 5 |
+| `07_semana-2-octubre.pdf` | 25 | 5 | 5 |
+| `08_semana-3-octubre.pdf` | 25 | 5 | 5 |
+| `09_semana-4-octubre.pdf` | 25 | 5 | 5 |
+| `10_semana-1-noviembre.pdf` | 25 | 5 | 5 |
+| `11_semana-2-noviembre.pdf` | 25 | 5 | 5 |
+| `12_semana-3-noviembre.pdf` | 25 | 5 | 5 |
+| `13_semana-4-noviembre.pdf` | 25 | 5 | 5 |
+| `14_semana-5-noviembre.pdf` | 25 | 5 | 5 |
+
+## What is left out
+
+- Sentences from *Al hueco*, which are quotations from other authors.
+- Words from the current week’s game while it is still open.
+
+## Corrections and contact
+
+We have checked the lists, but errors and inaccuracies may remain. For an authoritative reference, consult the *Diccionario de la lengua española* or the *Diccionario panhispánico de dudas*. If you spot an error, email [hola@palabros.org](mailto:hola@palabros.org).
+
+Palabros is a project by [Un óbolo para Belisario](https://palabros.org/acerca-de).
+
+Play at [palabros.org](https://palabros.org/).
+
+---
+
 # Corpus de Palabros
 
 *El juego de ortografía en español · [palabros.org](https://palabros.org/)*  
